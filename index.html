@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ValGood AI | AI Creator</title>
+<title>ValGood AI | AI Creator & Director</title>
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -14,33 +14,46 @@ color:#fff;
 font-family:Arial,sans-serif;
 }
 header{
-padding:25px;
+padding:22px;
 text-align:center;
 color:#d8b981;
-font-size:28px;
+font-size:25px;
 letter-spacing:5px;
-border-bottom:1px solid #30291f;
 }
 .hero{
-min-height:75vh;
+min-height:88vh;
 display:flex;
 flex-direction:column;
 align-items:center;
-justify-content:center;
+justify-content:flex-end;
 text-align:center;
 padding:40px 20px;
-background:radial-gradient(ellipse at top,#35291e,#0b0b0d 75%);
+background:
+linear-gradient(to bottom,
+transparent 25%,
+rgba(0,0,0,.25) 45%,
+#0b0b0d 100%),
+url('IMG_20261201_205735_975.jpg')
+center 25% / cover no-repeat;
+}
+.hero-content{
+animation:appear 1.5s ease both;
+}
+@keyframes appear{
+from{opacity:0;transform:translateY(25px)}
+to{opacity:1;transform:translateY(0)}
 }
 .tag{
 color:#d8b981;
-letter-spacing:4px;
-font-size:12px;
+letter-spacing:3px;
+font-size:11px;
 }
 h1{
 font-family:Georgia,serif;
-font-size:clamp(42px,8vw,85px);
+font-size:clamp(44px,9vw,85px);
 font-weight:normal;
-margin:25px 0;
+color:#e4c995;
+margin:20px 0;
 }
 h2{
 font-family:Georgia,serif;
@@ -49,8 +62,9 @@ color:#d8b981;
 font-weight:normal;
 }
 p{
-color:#bbb;
-line-height:1.8;
+color:#ccc;
+line-height:1.7;
+font-size:16px;
 }
 .btn{
 display:inline-block;
@@ -58,11 +72,11 @@ background:#d8b981;
 color:#111;
 padding:17px 28px;
 text-decoration:none;
-margin-top:20px;
+margin-top:15px;
 border-radius:3px;
 }
 section{
-padding:50px 20px;
+padding:45px 20px;
 max-width:1100px;
 margin:auto;
 text-align:center;
@@ -70,14 +84,14 @@ text-align:center;
 .grid{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-gap:20px;
+gap:15px;
 }
 .card{
-padding:45px 20px;
+padding:28px 18px;
 background:linear-gradient(145deg,#211c17,#111);
 border:1px solid #51432e;
 border-radius:8px;
-transition:0.3s;
+transition:.3s;
 }
 .card:hover{
 transform:translateY(-5px);
@@ -85,8 +99,8 @@ border-color:#d8b981;
 }
 .number{
 color:#d8b981;
-font-size:13px;
-letter-spacing:3px;
+font-size:11px;
+letter-spacing:2px;
 }
 footer{
 text-align:center;
@@ -95,6 +109,16 @@ border-top:1px solid #30291f;
 color:#888;
 font-size:13px;
 }
+@media(min-width:800px){
+.hero{
+background-size:cover;
+background-position:center 25%;
+}
+}
+@media(prefers-reduced-motion:reduce){
+.hero-content{animation:none}
+html{scroll-behavior:auto}
+}
 </style>
 </head>
 <body>
@@ -102,11 +126,15 @@ font-size:13px;
 <header>ValGood AI</header>
 
 <div class="hero">
+<div class="hero-content">
 <div class="tag">AI CREATOR & VISUAL DIRECTOR</div>
-<h1>От воображения<br>к реальности</h1>
-<p>Искусственный интеллект.<br>
-Настоящие эмоции.</p>
-<a class="btn" href="#portfolio">Смотреть портфолио</a>
+<h1>ValGood AI</h1>
+<p>От воображения к реальности.<br>
+Искусственный интеллект. Настоящие эмоции.</p>
+<a class="btn" href="#portfolio">
+Смотреть портфолио
+</a>
+</div>
 </div>
 
 <section>
@@ -114,14 +142,16 @@ font-size:13px;
 <h2>Давайте знакомиться</h2>
 <p>Меня зовут Валерия. Я нейрокреатор,
 AI-продюсер и режиссёр визуальных историй.
-Создаю уникальный контент, объединяя
-искусственный интеллект, творчество
-и кинематографическую эстетику.</p>
+Создаю уникальный контент на пересечении
+искусства, технологий и кино.</p>
+<p>Превращаю смелые идеи в фотографии,
+видеоролики и истории, которые вызывают эмоции.</p>
 </section>
 
 <section id="portfolio">
 <div class="tag">SELECTED WORKS</div>
 <h2>Моё портфолио</h2>
+
 <div class="grid">
 
 <div class="card">
@@ -178,4 +208,4 @@ AI-продюсер и режиссёр визуальных историй.
 </footer>
 
 </body>
-  </html>
+</html>
